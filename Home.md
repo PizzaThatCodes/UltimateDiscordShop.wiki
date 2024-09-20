@@ -5,7 +5,7 @@ Welcome to the official wiki for UltimateDiscordShop (UDS), a powerful Minecraft
 
 Table of Contents
 
-[Installation](https://github.com/PizzaThatCodes/UltimateDiscordShop/wiki/Home/_edit#installation)
+[Installation](https://github.com/PizzaThatCodes/UltimateDiscordShop/wiki/Installation)
 
 [Configuration](https://github.com/PizzaThatCodes/UltimateDiscordShop/wiki/Home/_edit#configuration)
 
