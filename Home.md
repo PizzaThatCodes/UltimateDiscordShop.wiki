@@ -7,14 +7,14 @@ Table of Contents
 
 [Installation](https://github.com/PizzaThatCodes/UltimateDiscordShop/wiki/Installation)
 
-[Configuration](https://github.com/PizzaThatCodes/UltimateDiscordShop/wiki/Home/_edit#configuration)
+[Configuration](https://github.com/PizzaThatCodes/UltimateDiscordShop/wiki/Configuration)
 
-[Features](https://github.com/PizzaThatCodes/UltimateDiscordShop/wiki/Home/_edit#features)
+[Features](https://github.com/PizzaThatCodes/UltimateDiscordShop/wiki/Features)
 
-[Commands and Permissions](https://github.com/PizzaThatCodes/UltimateDiscordShop/wiki/Home/_edit#commands-and-permissions)
+[Commands and Permissions](https://github.com/PizzaThatCodes/UltimateDiscordShop/wiki/Commands)
 
-[License](https://github.com/PizzaThatCodes/UltimateDiscordShop/wiki/Home/_edit#license)
+[License](https://github.com/PizzaThatCodes/UltimateDiscordShop/blob/main/LICENSE)
 
-[FAQ](https://github.com/PizzaThatCodes/UltimateDiscordShop/wiki/Home/_edit#faq)
+[FAQ](https://github.com/PizzaThatCodes/UltimateDiscordShop/wiki/FAQ)
 
-[Support](https://github.com/PizzaThatCodes/UltimateDiscordShop/wiki/Home/_edit#support)
+[Support](https://github.com/PizzaThatCodes/UltimateDiscordShop/wiki/Support)
