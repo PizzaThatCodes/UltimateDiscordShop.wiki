@@ -17,6 +17,4 @@ Table of Contents
 
 [FAQ](https://github.com/PizzaThatCodes/UltimateDiscordShop/wiki/Home/_edit#faq)
 
-[Contributing](https://github.com/PizzaThatCodes/UltimateDiscordShop/wiki/Home/_edit#contributing)
-
 [Support](https://github.com/PizzaThatCodes/UltimateDiscordShop/wiki/Home/_edit#support)
